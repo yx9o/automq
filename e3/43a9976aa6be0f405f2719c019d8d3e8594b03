@@ -1,0 +1,26 @@
+s3stream/src/main/java/com/automq/stream/s3/wal/impl/object/ObjectUtils.java
+  s_5be19f40396007::t_8eedf924feb1da 83,85,89-107,109-110
+s3stream/src/test/java/com/automq/stream/s3/wal/impl/object/ObjectUtilsTest.java
+  s_5be19f40396007::t_b563fc270f3151 26-28,30,32-33,39,75-96,98-115,119-131
+  s_5be19f40396007::t_5b8f2549d34fc5 97,116-118
+  s_5be19f40396007::t_c43741bbe165f5 132
+s3stream/src/test/java/com/automq/stream/s3/wal/impl/object/ObjectWALServiceTest.java
+  s_5be19f40396007::t_cfec3ad0c79606 32,46,342-394
+  s_5be19f40396007::t_a5e84cf349f580 395
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e343a9976aa6be0f405f2719c019d8d3e8594b03",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
