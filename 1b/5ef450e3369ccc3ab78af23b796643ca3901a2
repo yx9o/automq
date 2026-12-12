@@ -1,0 +1,22 @@
+s3stream/src/main/java/com/automq/stream/s3/operator/MultiPartWriter.java
+  s_5be19f40396007::t_e00863e5d40427 310-314
+s3stream/src/test/java/com/automq/stream/s3/operator/MultiPartWriterTest.java
+  s_5be19f40396007::t_7bc49489d2b1a3 26,32,49,75,77,520-723
+  s_5be19f40396007::t_77f4a5691eb9dc 724
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1b5ef450e3369ccc3ab78af23b796643ca3901a2",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
