@@ -1,0 +1,21 @@
+s3stream/src/main/java/com/automq/stream/utils/FutureUtil.java
+  s_5be19f40396007::t_2ea8c2cb8cf8b3 176
+s3stream/src/test/java/com/automq/stream/utils/FutureUtilTimeoutIsolationTest.java
+  s_5be19f40396007::t_1c35d7bc6e6c65 1-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8d1872f89fd1fc1fc5fdebc21d15ad0fb60fd271",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
