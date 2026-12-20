@@ -1,0 +1,21 @@
+s3stream/src/main/java/com/automq/stream/s3/S3Stream.java
+  s_5be19f40396007::t_7f857dcb6a629a 134,434-445,460-461,474-485
+s3stream/src/test/java/com/automq/stream/s3/S3StreamForceCloseEscalationTest.java
+  s_5be19f40396007::t_483fa578277e95 1-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4ea1e119ed4e7e7b567b5ef88e039269bcdca6bf",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
