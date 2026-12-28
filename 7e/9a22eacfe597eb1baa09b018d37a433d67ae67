@@ -1,0 +1,23 @@
+s3stream/src/test/java/com/automq/stream/s3/operator/MultiPartWriterTest.java
+  s_5be19f40396007::t_38c13d9e269869 734-771,773-781,785-819,821-828
+  s_5be19f40396007::t_ec4080b69cbbaa 772,782-784,820
+s3stream/src/main/java/com/automq/stream/s3/operator/MultiPartWriter.java
+  s_5be19f40396007::t_bd7371a631a28a 60,93-96,107,109-112,126-129,150,162,177-179,218-221,245-252,355,357-360
+  s_5be19f40396007::t_ec4080b69cbbaa 239-241,243-244,278,313-317,320-321,356
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e9a22eacfe597eb1baa09b018d37a433d67ae67",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
