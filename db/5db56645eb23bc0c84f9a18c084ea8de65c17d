@@ -1,0 +1,22 @@
+s3stream/src/main/java/com/automq/stream/s3/operator/LocalFileObjectStorage.java
+  s_5be19f40396007::t_b76c4f7d10a17b 323
+s3stream/src/test/java/com/automq/stream/s3/operator/LocalFileObjectStorageTest.java
+  s_5be19f40396007::t_b76c4f7d10a17b 26,33-36,39,41-42,44,49,57,60-64,109-184
+  s_5be19f40396007::t_2380d0319149e5 185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db5db56645eb23bc0c84f9a18c084ea8de65c17d",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
