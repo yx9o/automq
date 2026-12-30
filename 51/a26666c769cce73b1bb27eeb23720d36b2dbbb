@@ -1,0 +1,21 @@
+s3stream/src/main/java/com/automq/stream/s3/compact/operator/DataBlockReader.java
+  s_5be19f40396007::t_85e11222878e05 220
+s3stream/src/test/java/com/automq/stream/s3/compact/operator/DataBlockReaderThrottleTest.java
+  s_5be19f40396007::t_85e11222878e05 1-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "51a26666c769cce73b1bb27eeb23720d36b2dbbb",
+  "prompts": {},
+  "sessions": {
+    "s_5be19f40396007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b41-1814-76f1-8794-b119a88b1db2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
